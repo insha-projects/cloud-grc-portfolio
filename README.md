@@ -1,10 +1,18 @@
-# Cloud GRC Portfolio
+# AWS Cloud Security, IAM & Governance Portfolio
 
-This repository contains hands-on Cloud Governance, Risk, and Compliance projects built in a personal AWS lab environment.
+Three hands-on personal AWS labs focused on cloud security controls, identity and access management, and evidence-based validation. The projects combine technical configuration and testing with governance and risk documentation.
 
-The purpose of this portfolio is to demonstrate practical cloud security and GRC skills, including risk assessment, IAM governance, access control review, federated identity, single sign-on, security control documentation, audit evidence collection, and compliance-style recommendations.
+**[Professional portfolio](https://inshadosani.com) · [Cloud operations labs](https://github.com/insha-projects/cloud-operations-learning) · [LinkedIn](https://www.linkedin.com/in/insha-dosani/)**
 
-These projects are designed to show the connection between technical cloud security controls and governance, risk, and compliance practices.
+## Start here
+
+| Project | Technical focus | Evidence |
+| --- | --- | --- |
+| [Federated Identity & SSO](./03-federated-identity-sso) | Okta, SAML, AWS IAM federated role, RBAC | [Successful sign-in and denied administrative action](./03-federated-identity-sso/testing-validation.md) |
+| [AWS Security Risk Assessment](./01-aws-security-risk-assessment) | IAM, MFA, S3, CloudTrail, AWS Budgets | [Control review](./01-aws-security-risk-assessment/security-controls-review.md) and [findings](./01-aws-security-risk-assessment/findings-and-recommendations.md) |
+| [IAM Governance Review](./02-iam-governance-review) | Group policies, access review, least privilege | [Permissions review](./02-iam-governance-review/iam-group-permissions-review.md) and [recommendations](./02-iam-governance-review/least-privilege-recommendations.md) |
+
+All work is from a personal learning environment, not a production deployment. Findings and recommendations are distinguished from controls actually implemented and tested.
 
 ## Portfolio Focus Areas
 
